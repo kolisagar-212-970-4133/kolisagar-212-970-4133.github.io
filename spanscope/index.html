@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpanScope</title><link rel="stylesheet" href="/style.css">
+<nav><a href="/">SK / SYSTEMS LAB</a><a href="https://github.com/kolisagar-212-970-4133/kolisagar-212-970-4133.github.io/tree/main/spanscope">SOURCE ↗</a></nav>
+<script type="module" src="app.js"></script>
+<div class="tag">01　 /　 DISTRIBUTED TRACING</div><h1>SpanScope</h1>
+<p>Which operation held up checkout? Inspect a Zipkin v2 JSON trace locally. Orange marks the span with the most time outside its direct children.</p>
+<div class="row"><input type="file" id="file" aria-label="Import JSON trace" accept=".json"><button id="demo">Load demo</button><button id="save">Export analysis ↓</button></div>
+<p id="status" role="status"></p><div class="stats" id="stats"></div>
+<section><div class="row"><input id="filter" placeholder="Service or operation" aria-label="Filter spans"><select id="order" aria-label="Sort"><option>Start time</option><option>Self time</option></select></div>
+<p>Operation　 /　 Timeline　 /　 Total &amp; self (ms)</p><div id="chart"></div></section>
+<small>Self time excludes the union of child intervals. It can include waiting and does not measure CPU usage.</small>

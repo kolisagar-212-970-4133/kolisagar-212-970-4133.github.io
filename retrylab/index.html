@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RetryLab</title><link rel="stylesheet" href="/style.css">
+<nav><a href="/">SK / SYSTEMS LAB</a><a href="https://github.com/kolisagar-212-970-4133/kolisagar-212-970-4133.github.io/tree/main/retrylab">SOURCE ↗</a></nav>
+<script type="module" src="app.js"></script>
+<div class="tag">02　 /　 RELIABILITY SIMULATOR</div><h1>RetryLab</h1>
+<p>Take a service offline at second 10. Compare how three retry policies affect traffic, lost requests and recovery under identical load.</p>
+<section><div class="row" id="controls"></div></section>
+<div class="row"><button id="reset">Reset</button><button id="save">Export runs ↓</button></div>
+<div class="stats" id="stats"></div>
+<section><h2>Attempts per second</h2><p id="legend"></p><div id="chart"></div>
+<label>Inspect second<input id="time" type="range" min="0" value="16"></label><output id="probe"></output></section>
+<div class="grid" id="runs"></div>
+<small>60 seconds of arrivals, then drain. Excess attempts fail immediately. P95 measures delay for successful requests only. Seed 42.</small>
