@@ -1,0 +1,23 @@
+body{max-width:1370px;padding:28px 5vw 44px}
+nav,nav div,footer,#filters,.brand{display:flex;align-items:center;flex-wrap:wrap;gap:20px}
+nav{margin-bottom:26px}nav a,footer a:last-child{color:#c1d9ea}
+.brand{color:white;gap:12px;letter-spacing:2px}
+i{background:#65e8fc;color:#05111d;padding:6px 9px;font-size:18px;letter-spacing:-1px;clip-path:polygon(18% 0,100% 0,100% 80%,82% 100%,0 100%,0 20%)}
+header{isolation:isolate;position:relative;overflow:hidden;border:1px solid #234456;border-radius:20px;background:#020b14}
+.engine{position:absolute;z-index:-1;inset:0 0 0 42%;background:url(engine.jpg) right center/175% auto no-repeat;mask-image:linear-gradient(90deg,transparent 0%,black 22%)}
+.intro{padding:6% 5%;width:56%}
+h1{font-size:clamp(42px,7vw,104px);line-height:1}
+h1 span,small{color:#64ecff}
+.intro p{font-size:clamp(16px,1.5vw,21px);max-width:38ch;color:#c3d6e4}
+.launch{display:inline-block;margin-top:10px;padding:13px 20px;background:#61edff;color:#001522;border-radius:7px;font-weight:750}
+main{padding:42px 0 25px}.row,footer{justify-content:space-between}
+#filters{gap:6px}button{font:600 14px system-ui;letter-spacing:0}
+button[aria-pressed=true]{border-color:#64ecff;color:#64ecff}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+article{display:flex;flex-direction:column;margin:0;transition:.25s}
+article[hidden]{display:none}article:hover{border-color:#50e8ff}
+article p{flex:1}h2{font-size:27px}h3{font-size:30px;letter-spacing:-1px;margin:5px 0 16px}
+footer{font-size:14px;font-weight:650;gap:10px}body>footer{margin-top:28px}
+svg{background-color:#04111c;border-radius:8px}
+@media(max-width:980px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.intro{width:100%;padding:26px 6% 0}.engine{position:relative;inset:auto;aspect-ratio:2;background-size:174%;mask-image:linear-gradient(0deg,transparent,black 20%)}header{display:flex;flex-direction:column-reverse}.gallery{grid-template-columns:1fr}nav div{gap:16px}nav{gap:14px}.tag{font-size:11px}h1{font-size:clamp(46px,12vw,72px)}.launch{margin:0 0 8px}article{padding:20px}#filters button{padding:8px;font-size:13px}footer a,nav a{padding:7px 0}main{padding-top:28px}}

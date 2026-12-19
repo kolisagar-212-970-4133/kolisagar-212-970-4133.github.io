@@ -14,3 +14,9 @@ $('refresh').onclick=async()=>{
   }finally{$('refresh').disabled=false}
 }
 $('refresh').click()
+for(const button of document.querySelectorAll('#filters button')){
+  button.onclick=()=>{
+    for(const b of document.querySelectorAll('#filters button')) b.setAttribute('aria-pressed',String(b===button))
+    for(const card of document.querySelectorAll('article')) card.hidden=button.textContent!=='All'&&button.textContent!==card.dataset.group
+  }
+}

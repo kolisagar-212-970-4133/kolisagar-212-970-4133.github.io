@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CacheScope</title><link rel="stylesheet" href="/style.css">
+<nav><a href="/">SK / SYSTEMS LAB</a><a href="https://github.com/kolisagar-212-970-4133/kolisagar-212-970-4133.github.io/tree/main/cachescope">SOURCE ↗</a></nav>
+<script type="module" src="../experiment.js"></script>
+<div class="tag">CACHE POLICY</div><h1>CacheScope</h1><p>Replay a request sequence. FIFO evicts the oldest insertion. LRU evicts the key used least recently.</p>
+<section><div class="row"><label>Example<select id="sample"><option>Hot key</option><option>FIFO wins</option><option>Cyclic scan</option></select></label><label>Cache slots<input id="value" type="number" step="any" value="4"></label></div>
+<textarea id="data" aria-label="Input data" rows="5" spellcheck="false"></textarea>
+<div class="row"><input type="file" id="file" aria-label="Import data"><button id="reset">Reset sample</button><button id="save">Export JSON ↓</button></div></section>
+<b role="status" id="status"></b><div id="stats" class="stats"></div><small>First 80 requests · ✓ hit / × miss. Counts include the full trace.</small><div id="results"></div>
+<details><summary>Input format and CLI</summary><p>Paste up to 50,000 case-sensitive keys separated by whitespace or commas. Both caches start empty. Entries have equal size and no expiration. Try the FIFO wins sample and compare the final B request.</p><code>echo "A B A C A" | node cachescope/cli.js 2</code></details>
